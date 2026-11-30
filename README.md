@@ -1,3 +1,18 @@
-# Informatics guide
+\# Информатика для первокурсника
 
-Topic: number systems
+
+
+Цель: мини-справочник по теме «Системы счисления».
+
+Автор: Dima Kolesnikov
+
+
+
+\## Файлы
+
+\- glossary.md — термины
+
+\- examples.md — разобранные примеры
+
+\- sources.md — источники
+
